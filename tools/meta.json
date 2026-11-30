@@ -44,76 +44,93 @@
    ]
   ],
   [
-   "Jiefeng Chen",
+   "Fangxu Yu",
    [
     "7"
    ]
   ],
   [
-   "Yixin Liu",
+   "Jiefeng Chen",
    [
     "8"
    ]
   ],
   [
-   "Haitian Zheng",
+   "Yixin Liu",
    [
     "9"
    ]
   ],
   [
-   "Wei Xiong",
+   "Kai Zhang",
    [
     "10"
    ]
   ],
   [
-   "Hejie Cui",
+   "Haitian Zheng",
    [
     "11"
    ]
   ],
   [
-   "Defu Cao",
+   "Wei Xiong",
    [
     "12"
    ]
   ],
   [
-   "Yuetai Li",
+   "Defu Cao",
    [
     "13"
    ]
   ],
   [
-   "Paulo Salem",
+   "Yuli Lin",
    [
     "14"
    ]
   ],
   [
-   "Romain Froger",
+   "Yuetai Li",
    [
     "15"
    ]
   ],
   [
-   "Liangliang Cao",
+   "Paulo Salem",
    [
     "16"
    ]
   ],
   [
+   "Romain Froger",
+   [
+    "17",
+    "18"
+   ]
+  ],
+  [
+   "Liangliang Cao",
+   [
+    "19"
+   ]
+  ],
+  [
    "Swadheen Shukla",
    [
-    "14"
+    "16"
    ]
   ],
   [
    "Prakhar Mehrotra",
    [
-    "18"
+    "20"
    ]
+  ],
+  [
+   "Daksh Vasistha",
+   []
   ],
   [
    "Carl Yang",
@@ -124,50 +141,50 @@
   [
    "Yue Zhao",
    [
-    "19"
+    "21"
    ]
   ],
   [
    "Xin Chen",
    [
-    "12"
+    "13"
    ]
   ],
   [
    "Chien-Sheng (Jason) Wu",
    [
-    "12"
+    "13"
    ]
   ],
   [
    "Silvio Savarese",
    [
-    "12"
+    "13"
    ]
   ],
   [
    "Shafiq Rayhan Joty",
    [
-    "12"
+    "13"
    ]
   ],
   [
    "Michel Galley",
    [
-    "14"
+    "16"
    ]
   ],
   [
    "Dan Roth",
    [
-    "20",
-    "21"
+    "22",
+    "23"
    ]
   ],
   [
    "Kush Varshney",
    [
-    "17"
+    "24"
    ]
   ],
   [
@@ -183,9 +200,15 @@
    ]
   ],
   [
+   "Philip S. Yu",
+   [
+    "25"
+   ]
+  ],
+  [
    "Jianfeng Gao",
    [
-    "14"
+    "16"
    ]
   ]
  ],
@@ -222,78 +245,98 @@
   ],
   [
    7,
+   "umd",
+   "University of Maryland"
+  ],
+  [
+   8,
    "google",
    "Google Cloud AI"
   ],
   [
-   8,
+   9,
    "lehigh",
    "Lehigh University"
   ],
   [
-   9,
+   10,
+   "stanford",
+   "Stanford University"
+  ],
+  [
+   11,
    "adobe",
    "Adobe"
   ],
   [
-   10,
+   12,
    "nvidia",
    "NVIDIA"
   ],
   [
-   11,
-   "google",
-   "Google"
-  ],
-  [
-   12,
+   13,
    "salesforce",
    "Salesforce"
   ],
   [
-   13,
+   14,
+   "duke",
+   "Duke University"
+  ],
+  [
+   15,
    "uw",
    "University of Washington"
   ],
   [
-   14,
-   "microsoft",
-   "Microsoft Research"
-  ],
-  [
-   15,
-   "meta",
-   "Meta"
-  ],
-  [
    16,
+   "microsoft",
+   "Microsoft"
+  ],
+  [
+   17,
+   "inria",
+   "Inria"
+  ],
+  [
+   18,
+   "sorbonne",
+   "Sorbonne University"
+  ],
+  [
+   19,
    "polyu",
    "The Hong Kong Polytechnic University"
   ],
   [
-   17,
-   "ibm",
-   "IBM Research"
-  ],
-  [
-   18,
+   20,
    "paypal",
    "PayPal"
   ],
   [
-   19,
+   21,
    "usc",
    "University of Southern California"
   ],
   [
-   20,
+   22,
    "oracle",
    "Oracle AI"
   ],
   [
-   21,
+   23,
    "upenn",
    "University of Pennsylvania"
+  ],
+  [
+   24,
+   "ibm",
+   "IBM Research"
+  ],
+  [
+   25,
+   "uic",
+   "University of Illinois Chicago"
   ]
  ],
  "toc": [
@@ -623,6 +666,10 @@
    112,
    112
   ],
+  "inst-duke": [
+   162,
+   112
+  ],
   "inst-emory": [
    112,
    112
@@ -633,6 +680,10 @@
   ],
   "inst-ibm": [
    112,
+   112
+  ],
+  "inst-inria": [
+   210,
    112
   ],
   "inst-lehigh": [
@@ -680,6 +731,22 @@
    112
   ],
   "inst-salesforce": [
+   112,
+   112
+  ],
+  "inst-sorbonne": [
+   112,
+   112
+  ],
+  "inst-stanford": [
+   112,
+   112
+  ],
+  "inst-uic": [
+   112,
+   112
+  ],
+  "inst-umd": [
    112,
    112
   ],

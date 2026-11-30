@@ -28,7 +28,11 @@ if WITH_PDF:
     shutil.copy(S / 'main.pdf', OUT / 'paper/from-assistants-to-coworkers.pdf')
 # authors and affiliations, exactly as in main.tex
 tex = (S / 'main.tex').read_text()
-authors = [(m.group(1), m.group(2).split(',')) for m in re.finditer(r'\\mbox\{([^\\]+?)\\textsuperscript\{([\d,]+)\}\}', tex)]
+byline = tex.split(r'\def\@author{', 1)[1].split(r'\par', 1)[0]
+authors = [(name, numbers.split(',') if numbers else [])
+           for name, numbers in re.findall(r'\\mbox\{([^{}\\]+)(?:\\textsuperscript\{([\d,]+)\})?\}', byline)]
+if len(authors) != byline.count(r'\mbox{'):
+    raise ValueError('Could not read every author in main.tex')
 affs = [(int(m.group(1)), m.group(2), m.group(3).strip()) for m in re.finditer(r'\\mbox\{\\textsuperscript\{(\d+)\}\\instmark\{([a-z]+)\}([^}]+)\}', tex)]
 assert authors and affs
 d = fitz.open(S / 'main.pdf')

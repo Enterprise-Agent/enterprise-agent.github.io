@@ -91,14 +91,16 @@ FRAMEWORKS = ('<table class="compare"><colgroup><col class="q">' + '<col>' * _sp
               + f'</tr><tr class="who"><td></td>{_head}</tr></thead><tbody>{_body}</tbody></table>')
 
 # ---- authors
-AUTHORS = ', '.join(f'<span>{html.escape(n)}<sup>{",".join(a)}</sup></span>' for n, a in meta['authors'])
-AFFILS = ''.join(f'<li><sup>{i}</sup><img src="assets/logos/inst-{k}.png" alt="" width="{dims["inst-" + k][0]}" height="{dims["inst-" + k][1]}">{html.escape(n)}</li>'
+def author_html(name, affiliations):
+    numbers = ','.join(affiliations)
+    superscript = f'<sup>{numbers}</sup>' if numbers else ''
+    return f'<span data-a="{numbers}">{html.escape(name)}{superscript}</span>'
+
+AUTHORS = ''.join(author_html(n, a) for n, a in meta['authors'])
+AFFILS = ''.join(f'<li data-n="{i}"><b>{i}</b><img src="assets/logos/inst-{k}.png" alt="" width="{dims["inst-" + k][0]}" height="{dims["inst-" + k][1]}">{html.escape(n)}</li>'
                  for i, k, n in meta['affiliations'])
 def bibname(n):
-    n = n.replace(' (Jason)', '')
-    parts = n.split()
-    last = 'Joty' if n.startswith('Shafiq') else parts[-1]
-    first = n[:n.rindex(last)].strip()
+    first, last = n.rsplit(' ', 1)
     return f'{last}, {first}'
 BIB = ('@misc{ma2026assistants,\n  title  = {From Assistants to Coworkers: {AI} Agents in the Enterprise},\n  author = {'
        + ' and '.join(bibname(n) for n, _ in meta['authors']) + '},\n  year   = {2026},\n  note   = {Preprint}\n}')
@@ -202,9 +204,6 @@ for _t, _s in PROBLEMS:
         assert _sent in _ch, _sent
 ten = [t for l, t, p in meta['toc'] if l == 2 and t.lower() in {x.lower() for x, _ in PROBLEMS}]
 assert len(ten) == 7, ten
-AUTHORS = ''.join(f'<span data-a="{",".join(a)}">{html.escape(n)}<sup>{",".join(a)}</sup></span>' for n, a in meta['authors'])
-AFFILS = ''.join(f'<li data-n="{i}"><b>{i}</b><img src="assets/logos/inst-{k}.png" alt="" width="{dims["inst-" + k][0]}" height="{dims["inst-" + k][1]}">{html.escape(n)}</li>'
-                 for i, k, n in meta['affiliations'])
 
 
 # ---------- parts written for the page in place of paper figures; their words and numbers are checked against the paper ----------
