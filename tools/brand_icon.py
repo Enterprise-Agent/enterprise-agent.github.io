@@ -1,4 +1,4 @@
-"""Prepare the site's cel-shaded green logo from tools/brand/enterprise-agent-cel-junction.png.
+"""Prepare the site's green inset logo from tools/brand/enterprise-agent-inset.png.
 Drop near-invisible specks, normalize nearly opaque pixels, then crop, center and resize.
 python3 tools/brand_icon.py <site dir>
 Writes assets/brand/icon.png (transparent, 256 px), and assets/favicon.png (64 px) and assets/apple-touch-icon.png (180 px)
@@ -9,7 +9,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 SITE = Path(sys.argv[1])
-SRC = Path(__file__).parent / 'brand/enterprise-agent-cel-junction.png'
+SRC = Path(__file__).parent / 'brand/enterprise-agent-inset.png'
 im = Image.open(SRC).convert('RGBA')
 alpha = im.getchannel('A').point(lambda v: 0 if v < 16 else (255 if v >= 250 else v))
 im.putalpha(alpha)
