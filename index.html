@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Marcellus+SC&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400;1,700&display=swap">
-<link rel="stylesheet" href="styles.css?v=34ce483d">
+<link rel="stylesheet" href="styles.css?v=da90aca5">
 <script>if(!document.hidden&&!/[?&]static/.test(location.search))document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -40,7 +40,8 @@
     <p class="lede">AI agents now read company records, use production tools, and sometimes act without approval for each case. This paper studies them as deployments, not as models.</p>
     <div class="actions">
       
-      <a class="btn btn-light" href="#boundary">Boundary framework</a>
+      <a class="btn btn-light" href="#abstract">Read the abstract</a>
+      <a class="btn btn-ghost" href="#boundary">Boundary framework</a>
       <a class="btn btn-ghost" href="#cite">Cite</a>
     </div>
   </div>
@@ -122,8 +123,14 @@
 
 <section id="abstract" class="rule">
   <div class="wrap split">
-    <div class="head" data-reveal><h2>Abstract</h2></div>
-    <p class="abstract" data-reveal>AI agents now read company records, use production tools, and sometimes act without approval for each case. This paper studies them as deployments, not as models. We define an <em>enterprise agent</em> as an agent that pursues partly specified goals, observes or acts on an organization’s records, systems, members, or outside parties, and works under authority granted by people in the organization. The definition separates three things that are often merged under the word “autonomy”: what the agent can do (capability), what it may commit the organization to (authority), and how much work is assigned to it (delegation). With this lens we review how enterprise agents are built, connected to company systems, coordinated, evaluated, and governed, including the products now on the market. The evidence points to three limits on what can be concluded. Better task performance does not by itself bring knowing when not to act, judgment about context, or safe recovery. Testing the parts does not validate the system built from them. And benchmark results do not show how an agent performs when work is delegated to it over time. We propose a checklist for reporting evaluations and set out open research problems in evaluation, authority, auditing, self-improvement, agents that expand their own authority, groups of agents, and the effects on work. We close with Boundary, an agent framework that keeps each permission in a Connection between an Agent and an Enterprise Service, checks every action against it, and stores what the agent learns with the Agent, the Service type, or the Connection.</p>
+    <div class="head" data-reveal><h2>Abstract</h2><p class="lead">AI agents now read company records, use production tools, and sometimes act without approval for each case. This paper studies them as deployments, not as models.</p></div>
+    <div class="abstract" data-reveal>
+    <p>We define an <em>enterprise agent</em> as an agent that pursues partly specified goals, observes or acts on an organization’s records, systems, members, or outside parties, and works under authority granted by people in the organization. The definition separates three things that are often merged under the word “autonomy”: what the agent can do (capability), what it may commit the organization to (authority), and how much work is assigned to it (delegation).</p>
+    <p>With this lens we review how enterprise agents are built, connected to company systems, coordinated, evaluated, and governed, including the products now on the market.</p>
+    <p>The evidence points to three limits on what can be concluded.</p>
+    <ol class="limits"><li>Better task performance does not by itself bring knowing when not to act, judgment about context, or safe recovery.</li><li>Testing the parts does not validate the system built from them.</li><li>And benchmark results do not show how an agent performs when work is delegated to it over time.</li></ol>
+    <p>We propose a checklist for reporting evaluations and set out open research problems in evaluation, authority, auditing, self-improvement, agents that expand their own authority, groups of agents, and the effects on work. We close with Boundary, an agent framework that keeps each permission in a Connection between an Agent and an Enterprise Service, checks every action against it, and stores what the agent learns with the Agent, the Service type, or the Connection.</p>
+  </div>
   </div>
 </section>
 

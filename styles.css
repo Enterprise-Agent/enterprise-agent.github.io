@@ -107,7 +107,13 @@ p:last-child { margin-bottom: 0; }
 
 /* ---------- title page ---------- */
 .hero { position: relative; margin-top: calc(-1 * var(--bar)); padding-block: calc(var(--bar) + clamp(56px, 9vw, 120px)) clamp(64px, 9vw, 116px); text-align: center; color: var(--on-dark); isolation: isolate; }
-.hero-ground { position: absolute; inset: 0; background: var(--forest); z-index: -2; }
+.hero-ground {
+  position: absolute; inset: 0; z-index: -2; background-color: var(--forest);
+  background-image:
+    radial-gradient(60% 55% at 50% 0%, rgba(110, 154, 92, 0.34), transparent 70%),
+    radial-gradient(42% 46% at 12% 100%, rgba(180, 234, 196, 0.10), transparent 72%),
+    radial-gradient(42% 46% at 88% 100%, rgba(248, 144, 72, 0.08), transparent 72%);
+}
 .hero-ground::after {           /* a faint floor plan grid that fades toward the edges */
   content: ""; position: absolute; inset: 0;
   background-image:
@@ -125,6 +131,7 @@ p:last-child { margin-bottom: 0; }
 @media (min-width: 760px) { .hero h1 span { white-space: nowrap; } }
 .hero .lede { text-wrap: balance; max-width: 60ch; margin: 30px auto 0; font-size: clamp(17.5px, 1.7vw, 21px); line-height: 1.6; color: var(--on-dark-sub); }
 .hero .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 36px; }
+
 .opening { padding-top: clamp(36px, 6vw, 76px); }
 
 /* ---------- figures: the paper's SVG, set into the page ---------- */
@@ -141,18 +148,18 @@ figcaption { margin: 20px auto 0; font-size: 15px; line-height: 1.6; color: var(
 figcaption b { color: var(--ink); font-weight: 800; margin-right: 5px; }
 
 /* ---------- people ---------- */
-.people { padding-block: clamp(40px, 5.6vw, 68px) clamp(44px, 6vw, 76px); text-align: center; }
-.authors { max-width: 1000px; margin: 0 auto; font-weight: 700; font-size: 17px; line-height: 1.5; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 14px; }
+.people { padding-block: clamp(36px, 5vw, 60px) clamp(40px, 5.4vw, 68px); text-align: center; }
+.authors { max-width: 1040px; margin: 0 auto; font-weight: 700; font-size: 16px; line-height: 1.45; display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 6px; }
 .authors span { white-space: nowrap; border-radius: 8px; padding: 3px 7px; transition: color .2s, background-color .2s, opacity .2s; }
 .authors sup { font-size: 0.66em; font-weight: 700; color: var(--faint); margin-left: 1px; }
-.affils { list-style: none; padding: 0; margin: 26px auto 0; max-width: 1040px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.affils { list-style: none; padding: 22px 0 0; margin: 24px auto 0; max-width: 1040px; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; border-top: 1px solid var(--hair); }
 .affils li {
   display: inline-flex; align-items: center; gap: 9px; white-space: nowrap;
-  background: var(--paper); border: 1px solid var(--hair); border-radius: 999px; padding: 6px 15px 6px 9px;
-  font-size: 14.5px; font-weight: 600; color: var(--sub); transition: border-color .2s, color .2s, opacity .2s, box-shadow .2s;
+  background: var(--panel-soft); border: 1px solid transparent; border-radius: 999px; padding: 4px 12px 4px 7px;
+  font-size: 13.5px; font-weight: 600; color: var(--sub); transition: border-color .2s, color .2s, opacity .2s, box-shadow .2s;
 }
-.affils li b { font-weight: 800; color: var(--faint); font-size: 12.5px; min-width: 14px; text-align: right; font-variant-numeric: tabular-nums; }
-.affils img { height: 22px; width: auto; }
+.affils li b { font-weight: 800; color: var(--faint); font-size: 11.5px; min-width: 14px; text-align: right; font-variant-numeric: tabular-nums; }
+.affils img { height: 18px; width: auto; }
 .people.linking .authors span, .people.linking .affils li { opacity: .34; }
 .people.linking .authors span.on { opacity: 1; background: var(--panel); color: var(--deep); }
 .people.linking .affils li.on { opacity: 1; border-color: var(--sage); color: var(--ink); box-shadow: 0 0 0 3px rgba(110, 154, 92, 0.16); }
@@ -166,7 +173,22 @@ section { padding-block: clamp(56px, 8vw, 112px); }
 h2 { font-family: var(--display); font-weight: 400; font-size: clamp(30px, 3.6vw, 46px); line-height: 1.12; letter-spacing: 0.002em; }
 .head p { color: var(--sub); margin-top: 18px; font-size: 17px; }
 h3 { font-size: 19px; font-weight: 800; line-height: 1.3; }
-.abstract { font-size: clamp(18px, 1.55vw, 20.5px); line-height: 1.72; }
+.abstract { font-size: clamp(17.5px, 1.4vw, 19px); line-height: 1.7; color: var(--ink); }
+.abstract p { margin: 0 0 1.05em; text-wrap: pretty; }
+@media (min-width: 981px) { #abstract .split { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } }
+#cite .split { grid-template-columns: minmax(0, 1fr); gap: clamp(20px, 2.6vw, 30px); }
+#cite .split > .head { position: static; }
+#abstract .head .lead { font-family: var(--display); font-size: clamp(22px, 2.15vw, 29px); line-height: 1.38; color: var(--forest); margin-top: 22px; text-wrap: pretty; }
+.abstract em { color: var(--deep); font-style: normal; font-weight: 700; }
+.abstract .limits { list-style: none; counter-reset: lim; margin: 0 0 1.25em; padding: 0; display: grid; gap: 8px; }
+.abstract .limits li {
+  counter-increment: lim; position: relative; padding: 13px 18px 13px 58px;
+  background: var(--panel-soft); border-radius: var(--radius-s); color: var(--ink);
+}
+.abstract .limits li::before {
+  content: counter(lim); position: absolute; left: 20px; top: 9px;
+  font-family: var(--display); font-size: 27px; line-height: 1.3; color: var(--sage);
+}
 .stack { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(22px, 3vw, 34px); }
 .stack > *, .split > * { min-width: 0; }
 .below { margin-top: clamp(30px, 4.6vw, 60px); }
