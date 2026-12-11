@@ -52,14 +52,14 @@ Six of the paper's figures and two of its tables are not shown as figures or tab
 |---|---|---|
 | Three limits, each with a broken link | Figure 7 | every phrase is in `tools/figures/transfer.svg`; the three sentences are in the abstract |
 | Five threat models | the threat-model figure of Section 9 | every phrase is in `tools/figures/threats.svg` |
-| Agent, Connection and Enterprise Service, with the five checks | Figure 18 | the three descriptions are copied from the Design text; the checks and scope lines are in `tools/figures/boundary-design.svg` |
-| Three problems and what Boundary does about each | Figure 17 | titles and answers are in `tools/figures/boundary-motivation.svg`; the sentences come from the figure's caption |
-| Multi-step tasks: a meter for each system and task type, one agent model at a time | Figure 19 | the totals and the "all 24 cases" result are in the text of Section 11 |
-| Learning across organizations: two rings and the counts for each Service type | Figure 20 | the totals are in the text of Section 11 |
+| Agent, Connection and Enterprise Service, with the five checks | Figure 19 | the three descriptions are copied from the Design text; the checks and scope lines are in `tools/figures/boundary-design.svg` |
+| Three problems and what Boundary does about each | Figure 18 | titles and answers are in `tools/figures/boundary-motivation.svg`; the sentences come from the figure's caption |
+| Multi-step tasks: a meter for each system and task type, one agent model at a time | Figure 20 | the totals and the "all 24 cases" result are in the text of Section 11 |
+| Learning across organizations: two rings and the counts for each Service type | Figure 21 | the totals are in the text of Section 11 |
 | Attacks on the life cycle of authority: a table with the Boundary columns marked | the lower block of the authority table | read from the LaTeX rows; the rows add up to the table's last row |
 | Framework comparison | Table 3 | read from the LaTeX rows; the five questions are copied from the text |
 
-The per-task-type counts of Figure 19 and the per-Service-type counts of Figure 20 are not printed in the paper. They are typed into `tools/build_site.py` from the figure generator (`build_boundary_figures.py`), so update them there when the experiments change. The build stops if a checked phrase or number no longer matches the paper.
+The per-task-type counts of Figure 20 and the per-Service-type counts of Figure 21 are not printed in the paper. They are typed into `tools/build_site.py` from the figure generator (`build_boundary_figures.py`), so update them there when the experiments change. The build stops if a checked phrase or number no longer matches the paper.
 
 The site logo shows a bright green agent core nested in a dark green enterprise frame. The gap between them marks the boundary. Its source is `tools/brand/enterprise-agent-inset.png`. `python3 tools/brand_icon.py .` exports `assets/brand/icon.png` for the bar and footer, `assets/favicon.png`, and `assets/apple-touch-icon.png`. It needs Pillow. The bar and footer show the logo on a white tile. Run the icon exporter before `tools/build_site.py` to refresh the versioned image URLs. Earlier logo designs are kept in `tools/brand/` for reference.
 
